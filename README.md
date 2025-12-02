@@ -20,7 +20,6 @@ Secondary weapon: **a BMW E39 repair manual**
 - Full-stack TypeScript  
 - High-performance backends  
 - Automation, workflow tools  
-- Car fitment data wizardry  
 
 ---
 
