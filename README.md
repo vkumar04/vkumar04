@@ -1,35 +1,42 @@
-# > whoami
-**Vick Kumar** — Senior Software Engineer  
-Full-Stack • AI/ML • Linux • Vim (yes, I can exit)
+```console
+$ vick --version
+vick 2027.0.0 (stable) — Senior Software Engineer
+```
+
+## Hi, I'm Vick 👋
+
+I'm a senior full-stack engineer. I design and ship production systems from the database to the UI, with a focus on **AI-native products**, **reliable backends**, and **fast, accessible front ends**.
+
+I'm happiest with a hard problem, a clean architecture, and a terminal open in Vim. (Yes, I can exit.)
+
+### 🛠️ What I do
+- **AI engineering:** agentic workflows, tool-calling, RAG pipelines, and Model Context Protocol (MCP) integrations, built for production rather than demos
+- **Full-stack product development:** type-safe apps from the data model through the API to a polished interface
+- **Distributed and fault-tolerant backends:** Elixir/OTP, background job systems, queues, and event-driven designs
+- **Developer experience:** testing strategy, CI/CD, reproducible environments, and tooling that helps teams ship faster
+
+### ⚙️ Stack
+```nix
+{
+  languages = [ "TypeScript" "Elixir" "Python" "Nix" ];
+  frontend  = [ "Next.js" "React" "TanStack" "Tailwind CSS" "shadcn/ui" ];
+  backend   = [ "Phoenix" "Ash" "Node.js" "NestJS" "FastAPI" ];
+  data      = [ "PostgreSQL" "Prisma" "Ecto" "Redis" ];
+  ai        = [ "Vercel AI SDK" "OpenAI Agents" "LangChain" "DSPy" "MCP" ];
+  testing   = [ "Vitest" "Playwright" "ExUnit" ];
+  infra     = [ "Docker" "Railway" "AWS S3" "Sentry" "GitHub Actions" ];
+  os        = "NixOS + Hyprland";
+}
+```
+
+### 🗺️ 2027 focus
+- Shipping AI features that are dependable, observable, and actually useful
+- Going deeper on Elixir and the BEAM for systems that have to stay up
+- Contributing more open-source tooling back to the community
+
+### 📷 Off the clock
+Photography • restoring a BMW E24 • small-form-factor PC builds • over-engineering my Linux setup
 
 ---
 
-# > cat bio.txt
-Building absurdly fast apps with **Next.js 16**, **React 19**, **TypeScript**,  
-and wiring them to **OpenAI Agents**, **ChatKit**, **LangChain**, and more.  
-
-I write code that compiles, boots, and *sometimes* doesn’t segfault.  
-Daily driver: **Linux (I use Arch btw)**  
-Primary weapon: **Vim**  
-Secondary weapon: **a BMW E39 repair manual**
-
----
-
-# > skills --list
-- AI agents & RAG systems  
-- Full-stack TypeScript  
-- High-performance backends  
-- Automation, workflow tools  
-
----
-
-# > hobbies
-Photography • BMW tinkering • SFF PC builds • Making code go brrr
-
----
-
-# > open vickkumar.dev
-https://vickkumar.dev  
-https://linkedin.com/in/vickkumar
-
-# > exit
+🌐 [vickkumar.dev](https://vickkumar.dev) · 💼 [LinkedIn](https://linkedin.com/in/vickkumar)
