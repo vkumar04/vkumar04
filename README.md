@@ -19,9 +19,9 @@ I'm happiest with a hard problem, a clean architecture, and a terminal open in V
 ### ⚙️ Stack
 ```nix
 {
-  languages = [ "TypeScript" "Elixir" "Rust" "PHP" "Python" "Nix" ];
+  languages = [ "TypeScript" "Elixir" "Rust" "Python" "Nix" ];
   frontend  = [ "Next.js" "React" "TanStack" "Tailwind CSS" "shadcn/ui" "Inertia.js" "Livewire" ];
-  backend   = [ "Phoenix" "Ash" "Laravel" "Axum" "Actix Web" "Node.js" "NestJS" "FastAPI" ];
+  backend   = [ "Phoenix" "Ash" "Laravel Rust" "Axum" "Actix Web" "Node.js" "NestJS" "FastAPI" ];
   rust      = [ "Tokio" "Serde" "SQLx" "Rustler" "Tauri" "wasm-bindgen" "Clap" "Cargo" ];
   data      = [ "PostgreSQL" "Prisma" "Ecto" "Eloquent" "SQLx" "Redis" ];
   ai        = [ "Vercel AI SDK" "OpenAI Agents" "LangChain" "DSPy" "MCP" ];
